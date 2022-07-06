@@ -1,0 +1,1 @@
+This project uses the data from the USDA Food nutrition values database to create a custom API delivering the nutritional information.
